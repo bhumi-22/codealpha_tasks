@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Sheet — Image Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="frame-mark">FRM /</div>
+  <h1>Contact Sheet</h1>
+  <p class="sub">A small gallery, sorted by roll.</p>
+</header>
+
+<nav class="filters" id="filters" aria-label="Filter gallery by category">
+  <button class="filter-btn is-active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="nature">Nature</button>
+  <button class="filter-btn" data-filter="urban">Urban</button>
+  <button class="filter-btn" data-filter="people">People</button>
+  <button class="filter-btn" data-filter="animals">Animals</button>
+</nav>
+
+<main class="gallery" id="gallery">
+  <!-- Gallery items are injected by script.js -->
+</main>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="lightbox-inner">
+    <button class="lb-close" id="lbClose" aria-label="Close viewer">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">&#8592;</button>
+
+    <figure class="lb-figure">
+      <img id="lbImage" src="" alt="">
+      <figcaption>
+        <span id="lbCaption"></span>
+        <span class="lb-count" id="lbCount"></span>
+      </figcaption>
+    </figure>
+
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">&#8594;</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
